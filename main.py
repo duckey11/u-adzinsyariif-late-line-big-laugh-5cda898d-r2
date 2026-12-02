@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "The facial scanner rejected my Monday face three times, so security escorted me in as a guest, all the way to my own desk."
+ENTRY = "The facial scanner rejected my Monday face three times, so security marched me in as a guest, all the way to my own desk."
 
 output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
 os.makedirs(output_dir, exist_ok=True)
